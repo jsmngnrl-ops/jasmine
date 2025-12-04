@@ -1,0 +1,41 @@
+body {
+  background: #f5f7ff;
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #5271ff, #7AA2FF);
+  padding: 14px 22px;
+  box-shadow: 0 3px 15px rgba(82,113,255,0.25);
+}
+
+.card, .table {
+  border-radius: 12px !important;
+}
+
+.btn-primary {
+  background-color: #5271ff !important;
+  border-color: #5271ff !important;
+}
+
+.btn-success {
+  background-color: #3cb371 !important;
+}
+
+.btn-danger {
+  background-color: #ff5c5c !important;
+}
+
+.nav-link {
+  color: #444;
+  padding: 10px 15px;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  background: #e0e6ff;
+}
+
+h4 {
+  color: #334;
+}

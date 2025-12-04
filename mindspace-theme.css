@@ -1,0 +1,150 @@
+/* =============================
+   MINDSPACE WELLNESS THEME
+   ============================= */
+
+body {
+  background: #F5F7FF;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, #5271ff, #7AA2FF);
+  padding: 14px 22px;
+  box-shadow: 0 3px 15px rgba(82,113,255,0.25);
+}
+
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.35rem;
+}
+
+.navbar .btn-outline-light {
+  border-radius: 20px;
+  padding: 4px 14px;
+}
+
+/* SIDEBAR */
+#sidebar {
+  background: #ffffff;
+  border-right: 1px solid #dbe1ff;
+  padding-top: 20px;
+  box-shadow: 2px 0 12px rgba(82, 113, 255, 0.08);
+}
+
+#sidebar h5 {
+  padding-left: 12px;
+  font-weight: 600;
+  color: #5271ff;
+  margin-bottom: 15px;
+}
+
+.nav-link {
+  color: #444 !important;
+  padding: 10px 18px;
+  border-radius: 10px;
+  margin: 3px 0;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background: #E0E6FF;
+  color: #5271ff !important;
+}
+
+/* ACTIVE NAV ITEM (Optional) */
+.nav-link.active {
+  background: #5271ff !important;
+  color: white !important;
+}
+
+/* MAIN CONTENT */
+.container-fluid .p-4 {
+  padding: 28px !important;
+}
+
+/* SECTION HEADERS */
+h4 {
+  font-weight: 600;
+  color: #3949ab;
+  margin-bottom: 18px;
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(82, 113, 255, 0.15);
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: #5271ff !important;
+  border-color: #5271ff !important;
+  border-radius: 12px;
+}
+
+.btn-secondary {
+  background-color: #6c8cff !important;
+  border-color: #6c8cff !important;
+  border-radius: 10px;
+}
+
+.btn-success {
+  border-radius: 10px;
+}
+
+.btn-outline-primary {
+  border-radius: 12px;
+}
+
+.btn-danger {
+  border-radius: 10px;
+}
+
+/* FORM ELEMENTS */
+.form-control, .form-select, textarea {
+  border-radius: 10px !important;
+  border: 1px solid #cdd5ff !important;
+  padding: 10px;
+}
+
+.form-control:focus, .form-select:focus, textarea:focus {
+  border-color: #5271ff !important;
+  box-shadow: 0 0 0 0.2rem rgba(82, 113, 255, 0.25) !important;
+}
+
+/* LIST GROUP */
+.list-group-item {
+  border: none;
+  border-radius: 12px !important;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 12px rgba(82, 113, 255, 0.1);
+}
+
+/* TABLES */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(82, 113, 255, 0.15);
+}
+
+.table thead {
+  background: #5271ff;
+  color: white;
+}
+
+.table tbody tr:hover {
+  background-color: #eef2ff;
+}
+
+/* CHART CANVAS */
+canvas {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(82, 113, 255, 0.12);
+}
